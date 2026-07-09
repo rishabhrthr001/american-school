@@ -1,0 +1,6 @@
+{
+  "name": "American School Expedition",
+  "description": "A premium, modern educational and adventure travel platform for students aged 12-18 organizing unforgettable global expeditions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
